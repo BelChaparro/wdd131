@@ -27,37 +27,37 @@
     <main>
         <form method="get" action="review.html" class="review-form">
             <fieldset>
-                <label>Product Name: *<hr>
+                <label>Product Name: *
                     <select id="prod-name" name="product-name" required>
                         <option value="" disabled selected>Select a Product ...</option>
                     </select>
                 </label>
 
-                <div>Overall Rating: *<hr></div>
+                <div>Overall Rating: *</div>
                 <label><input type="radio" name="rating" id="one-star" required>★</label>
                 <label><input type="radio" name="rating" id="two-star" required>★★</label>
                 <label><input type="radio" name="rating" id="three-star" required>★★★</label>
                 <label><input type="radio" name="rating" id="four-star" required>★★★★</label>
                 <label><input type="radio" name="rating" id="five-star" required>★★★★★</label>
 
-                <label>Date of Installation: *<hr>
+                <label>Date of Installation: *
                     <input type="date" id="date" name="date" required>
                 </label>
 
-                <div>Useful Features: <hr></div>
+                <div>Useful Features: </div>
                 <label><input type="checkbox" id="design" name="features" value="design">Design</label>
                 <label><input type="checkbox" id="durability" name="features" value="durability">Durability</label>
                 <label><input type="checkbox" id="ease-of-use" name="features" value="ease-of-use">Ease of Use</label>
                 <label><input type="checkbox" id="performance" name="features" value="performance">Performance</label>
                 
-                <label>Written Review: <span class="optional">(Optional)</span><hr>
+                <label>Written Review: <span class="optional">(Optional)</span>
                     <textarea id="review" name="review" placeholder="Write your review here..."></textarea>
                 </label>
-                <label>Your Name: <span class="optional">(Optional)</span><hr>
+                <label>Your Name: <span class="optional">(Optional)</span>
                     <input type="text" id="user-name" name="user-name">
                 </label>
 
-                <input type="submit" value="Post Review"></input>
+                <input type="submit" value="Post Review">
             </fieldset>
             
         </form>
@@ -67,3 +67,4 @@
         <p>Last Modification: <span id="last-modified"></span></p>
     </footer>
 </body>
+</html>

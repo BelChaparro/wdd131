@@ -63,11 +63,6 @@ main {
     font-size: .9rem;
     max-width: 400px;
 }
-.review-form hr {
-    border-bottom: 1px dotted var(--dark-bg);
-    margin-bottom: 1px;
-    max-width: 400px;
-}
 
 .review-form div {
     margin-bottom: -.7rem;
