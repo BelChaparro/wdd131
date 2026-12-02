@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+
+    <meta name="author" content="Belén Chaparro">
+    <meta name="description" content="This page shows a product review form. It provides a confirmation page
+    and follows good form design principles.">
+    
+    <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/form-large.css">
+    
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,300&display=swap" rel="stylesheet">
+
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Product Review </h1>
+    </header>
+    <main>
+        <form method="get" action="review.html" class="review-form">
+            <fieldset>
+                <label>Product Name: *<hr>
+                    <select id="prod-name" name="product-name" required>
+                        <option value="" disabled selected>Select a Product ...</option>
+                    </select>
+                </label>
+
+                <div>Overall Rating: *<hr></div>
+                <label><input type="radio" name="rating" id="one-star" required>★</label>
+                <label><input type="radio" name="rating" id="two-star" required>★★</label>
+                <label><input type="radio" name="rating" id="three-star" required>★★★</label>
+                <label><input type="radio" name="rating" id="four-star" required>★★★★</label>
+                <label><input type="radio" name="rating" id="five-star" required>★★★★★</label>
+
+                <label>Date of Installation: *<hr>
+                    <input type="date" id="date" name="date" required>
+                </label>
+
+                <div>Useful Features: <hr></div>
+                <label><input type="checkbox" id="design" name="features" value="design">Design</label>
+                <label><input type="checkbox" id="durability" name="features" value="durability">Durability</label>
+                <label><input type="checkbox" id="ease-of-use" name="features" value="ease-of-use">Ease of Use</label>
+                <label><input type="checkbox" id="performance" name="features" value="performance">Performance</label>
+                
+                <label>Written Review: <span class="optional">(Optional)</span><hr>
+                    <textarea id="review" name="review" placeholder="Write your review here..."></textarea>
+                </label>
+                <label>Your Name: <span class="optional">(Optional)</span><hr>
+                    <input type="text" id="user-name" name="user-name">
+                </label>
+
+                <input type="submit" value="Post Review"></input>
+            </fieldset>
+            
+        </form>
+    </main>
+    <footer>
+        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina</p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>

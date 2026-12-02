@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Successful Product Review</title>
+
+    <meta name="author" content="Belén Chaparro">
+    <meta name="description" content="This page shows a confirmation message after a successful submission of the product review form."/>
+    <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/form-large.css">
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,300&display=swap" rel="stylesheet">
+    
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Product Review Completed</h1>
+    </header>
+    <main>
+        <p class="confirmation-msg">Review #<span id="num-reviews"></span> completed! Thank you for your review!</p>
+        <a href="form.html"><button id="back-to-form">Submit Another Review</button></a>
+    </main>
+    <footer>
+        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina</p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>

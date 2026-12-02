@@ -1,0 +1,133 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colors */
+:root {
+    --light-bg: #F2D7EE;
+    --dark-bg: #692c6d;
+    --dark-text: #0E103D;
+    --border-color: #ddd;
+}
+
+/* Body */
+body {
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+}
+
+/* Header */
+header {
+    background-color: var(--dark-bg);
+    color: var(--light-bg);
+    padding: 1rem;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+/* Main */
+main {
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    margin: 20px auto;
+    min-height: 20rem;
+}
+
+.confirmation-msg {
+    font-size: 1.2rem;
+    color: var(--dark-text);
+    text-align: center;
+    padding: 1rem;
+}
+
+/* --- Form Styling --- */
+.review-form fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: .5rem 2%;
+}
+
+.review-form label {
+    display: block;
+}
+
+.review-form div, .review-form label {
+    padding-top: 1rem;
+    color: var(--dark-text);
+    font-size: .9rem;
+    max-width: 400px;
+}
+.review-form hr {
+    border-bottom: 1px dotted var(--dark-bg);
+    margin-bottom: 1px;
+    max-width: 400px;
+}
+
+.review-form div {
+    margin-bottom: -.7rem;
+}
+
+.review-form .optional {
+    color: var(--dark-bg);
+}
+
+.review-form input[type="text"],
+.review-form textarea,
+.review-form input[type="date"],
+.review-form select{
+    display: block;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: .75rem;
+    color: var(--dark-text);
+    width: 100%;
+    max-width: 400px;
+    appearance: none; /* Overrides default browser styles */
+}
+
+.review-form input[type="radio"],
+.review-form input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.review-form input[type="submit"], button {
+    border: none;
+    background-image: linear-gradient(var(--dark-bg), var(--dark-text));
+    border-radius: 5px;
+    color: var(--light-bg);
+    padding: .8rem;
+    width: 96%;
+    max-width: 400px;
+    margin: 1rem 2%;
+    box-shadow: 1px 1px 4px var(--border-color);
+    cursor: pointer;
+}
+
+button a {
+    text-decoration: none;
+    color: var(--light-bg);
+}
+
+button:hover, .review-form input[type="submit"]:hover {
+    cursor: pointer;
+    background-image: linear-gradient(var(--dark-text), var(--dark-bg));
+}
+
+button {
+    margin: 1rem auto;
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-bg);
+    color: var(--light-bg);
+    text-align: center;
+    padding: 1rem;
+}

@@ -1,0 +1,28 @@
+/* Large view */
+@media screen and (min-width: 62.5em) {
+
+    main {
+        padding: 0 15%;
+    }
+
+    .review-form fieldset {
+        padding: .5rem 5%;
+    }
+
+    .review-form input[type="submit"] {
+        margin: 1rem auto;
+    }
+}
+
+/* Medium view */
+@media screen and (min-width: 37.5em) {
+
+    main {
+        max-width: 37rem;
+        padding: 0 5%;
+    }
+
+    .review-form input[type="submit"] {
+        margin: 20px auto;
+    }
+}
