@@ -125,23 +125,33 @@ const newTemplesLink = document.getElementById("new-temples");
 const largeTemplesLink = document.getElementById("large-temples");
 const smallTemplesLink = document.getElementById("small-temples");
 
+// Get title element
+let pageTitle = document.getElementById("page-title");
+
 // Home
-home.addEventListener("click", () => createTempleCard(temples));
+home.addEventListener("click", () => {
+  pageTitle.textContent = `Home`;
+  createTempleCard(temples)
+});
 // Old
 oldTemplesLink.addEventListener("click", () => {
-    createTempleCard(temples.filter(temple => temple.dedicated.split(", ")[0] < 1900));
+  pageTitle.textContent = `Old - (before 1900s)`;
+  createTempleCard(temples.filter(temple => temple.dedicated.split(", ")[0] < 1900));
 });
 // New
 newTemplesLink.addEventListener("click", () => {
-    createTempleCard(temples.filter(temple => temple.dedicated.split(", ")[0] > 2000));
+  pageTitle.textContent = `New - (after 2000s)`;
+  createTempleCard(temples.filter(temple => temple.dedicated.split(", ")[0] > 2000));
 });
 // Large
 largeTemplesLink.addEventListener("click", () => {
-    createTempleCard(temples.filter(temple => temple.area > 90000));
+  pageTitle.textContent = `Large - (more than 90.000 sqft)`;
+  createTempleCard(temples.filter(temple => temple.area > 90000));
 });
 // Small
 smallTemplesLink.addEventListener("click", () => {
-    createTempleCard(temples.filter(temple => temple.area < 10000));
+  pageTitle.textContent = `Small - (less than 10.000 sqft)`;
+  createTempleCard(temples.filter(temple => temple.area < 10000));
 });
 
 
