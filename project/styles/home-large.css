@@ -1,0 +1,17 @@
+/* Large viewports */
+@media (min-width: 45.625em) { /*1000px */
+    
+    /* Main */
+    main {
+        max-width: 1200px;
+    }
+}
+
+/* Medium view */
+@media screen and (min-width: 37.5em) { /*600px */
+
+    /* Main */
+    section {
+        margin: 3.5rem 0;
+    }
+}

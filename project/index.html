@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+
+    <meta name="author" content="Belén Chaparro" />
+    <meta name="description"
+        content="WDD131 - Dynamic Web Fundamentals final Project. This is the home page for the 'One Paw at a Time' site."/>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/home.css" />
+    <link rel="stylesheet" href="styles/home-large.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro&family=Source+Sans+3&display=swap" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="scripts/base.js" defer></script>
+</head>
+<body>
+    <header>
+        <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50">
+        <h1>One Paw at a Time</h1>
+        <p>COMPASSION IN ACTION</p>
+        <button type="button" id="menu" aria-label="Toggle menu"></button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" class="active" id="home">Home</a></li>
+                <li><a href="observe.html" id="observe">Recognize a need</a></li>
+                <li><a href="rescue.html" id="rescue">How to help</a></li>
+                <li><a href="adoption.html" id="adoption">Fostering & Adoption</a></li>
+                <li><a href="contact.html" id="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h2 class="title">Don't look away. &nbspYOU can make a difference!</h2>
+            <p>Every life deserves a chance. A little help can be the beginnig of a new life.</p>
+            <div class="hero">
+                <picture>
+                    <source media="(min-width: 1000px)" srcset="images/stray-dogs-hero-medium.webp">
+                    <source media="(min-width: 600px)" srcset="images/stray-dogs-hero-large.webp">
+                    <img src="images/stray-dogs-hero-small.webp" alt="Image of two stray dogs resting on the sidewalk." width="500" height="250">
+                </picture>
+            </div>
+            <button type="button" class="action-btn">Start Helping →</button>
+        </section>
+
+        <section>
+            <h3>You don't have to save them all, start one paw at a time.</h3>
+            <p>Learn how to turn compassion into action.</p>
+            <div class="steps">
+                <h4 class="step-title">01 - OBSERVE & ASSESS</h4>
+                <p>Before you help, observe. Conditions, behavior and the environment will determine the best approach.</p>
+            </div>
+            <div class="steps">
+                <h4 class="step-title">02 - RESCUE & INITIAL CARE</h4>
+                <p>This is where you get involved safely. Assist the animal, provide protection, and help them heal.</p>
+            </div>
+            <div class="steps">
+                <h4 class="step-title">03 - FOSTERING & FINDING A PERMANENT HOME</h4>
+                <p>What fostering involves, understanding the dog's needs, finding responsible permanent homes, follow-up.</p>
+            </div>
+        </section>
+        
+        <section id="action-section">
+            <h3>You can be someone's second chance.</h3>
+            <button type="button" class="action-btn">Start Helping Today!</button>
+        </section>
+    </main>
+
+    <footer>
+        <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50" loading="lazy">
+        <p id="site-name"> -- <strong>One Paw at a Time</strong> -- </p>
+        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina | <a href="references.html" id="ref-link">References</a></p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>

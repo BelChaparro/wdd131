@@ -1,0 +1,48 @@
+/* Large view */
+@media screen and (min-width: 45.625em) { /* 1000px */
+
+    /* Header*/
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #menu {
+        display: none; /* Hide ☰ button */
+    }
+
+    .navigation {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    .navigation a {
+        display: block;
+        flex: 1 1 100%;
+    }
+
+    img {
+        width: 400px;
+        height: 250px;
+    }
+}
+
+/* Medium view */
+@media screen and (min-width: 37.5em) {
+    /*600px */
+
+    /* Header */
+    #site-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    header p {
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
