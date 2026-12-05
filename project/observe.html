@@ -12,6 +12,7 @@
     
     <!-- Styles -->
     <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/base-large.css" />
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +25,19 @@
 </head>
 <body>
     <header>
-
+        <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50">
+        <h1>One Paw at a Time</h1>
+        <p>COMPASSION IN ACTION</p>
+        <button type="button" id="menu" aria-label="Toggle menu"></button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" id="home">Home</a></li>
+                <li><a href="observe.html" class="active" id="observe">Recognize a need</a></li>
+                <li><a href="rescue.html" id="rescue">How to help</a></li>
+                <li><a href="adoption.html" id="adoption">Fostering & Adoption</a></li>
+                <li><a href="contact.html" id="contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
@@ -32,7 +45,10 @@
     </main>
     
     <footer>
-        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina | <a href="references.html">References</a></p>
+        <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50" loading="lazy">
+        <p id="site-name"> -- <strong>One Paw at a Time</strong> -- </p>
+        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina | <a href="references.html"
+                id="ref-link">References</a></p>
         <p>Last Modification: <span id="last-modified"></span></p>
     </footer>
 </body>
