@@ -8,11 +8,12 @@
 
     <meta name="author" content="Belén Chaparro" />
     <meta name="description" content="WDD131 - Dynamic Web Fundamentals final Project. This is the Rescue & Initial Care page for the 'One Paw at a Time' site.
-        It includes information on how to take action and provide an animal with the help it needs." />
+        It includes information on how to take action and provide an animal with the help it needs after observing conditions and assessing safety." />
 
     <!-- Styles -->
     <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/rescue.css" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,8 +21,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro&family=Source+Sans+3&display=swap" rel="stylesheet">
 
     <!-- Scripts -->
-    <script src="scripts/getdates.js" defer></script>
     <script src="scripts/base.js" defer></script>
+    <script src="scripts/rescue.js" defer></script>
 </head>
 
 <body>
@@ -41,9 +42,198 @@
         </nav>
     </header>
 
-    <main>
+<main>
+    <section class="hero-section">
+        <p>Interactive Guide - <span id="stage">STAGE 2 of 3</span></p>
+        <h2 class="title">Rescue and Protect</h2>
+        <div class="hero">
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/page2-hero-large.webp">
+                <source media="(min-width: 600px)" srcset="images/page2-hero-med.webp">
+                <img src="images/page2-hero-sm.webp" alt="Image of a stray dog sniffing the hand of a friendly stranger." width="500"
+                    height="250">
+            </picture>
+            <p>You've evaluated the situation. Now it's time to organize a safe intervention and prepare to provide our furry friend 
+                with the initial car it needs.</p>
+        </div>
+    </section>
 
-    </main>
+    <section class="action-section">
+
+        <div id="prepare">
+            <img class="rescue-svg" src="images/suitcase.svg" alt="Carry-On suitcase Icon" width="30" height="30" loading="lazy">
+            <h3>What elements do you need?</h3>
+
+            <label>What kind of animal needs assistance? *
+                <select id="animal-type" name="animal" required>
+                    <option value="" disabled selected>Select Species ...</option>
+                    <option value="dog">Dog</option>
+                    <option value="cat">Cat</option>
+                    <option value="other">Other / I'm not sure</option>
+                </select>
+            </label>
+
+            <h4>General elements needed:</h4>
+            <div id="items-list"></div>
+            <p class="disclaimer">Note: Species-specific elements are marked with: * .</p>
+        </div>
+
+
+        <div id="approach">
+            <img class="rescue-svg" id="animal-type-svg" src="images/dog.svg" alt="Dog Icon" width="30" height="30" loading="lazy">
+            <h3>General considerations before approaching an animal:</h3>
+            <ul>
+                <li>Avoid sudden movements.</li>
+                <li>Do not scream, use a calm voice.</li>
+                <li>Do not force physical contact immediately.</li>
+                <li>Respect the animal's timing.</li>
+                <li>Use long sleeve clothing and gloves to protect your skin.</li>
+            </ul>
+            
+            <h4>A fearful animal may: </h4>
+            <ul>
+                <li>Have a crouched, hunched or leaning backbard posture.</li>
+                <li>Have dilated pupils.</li>
+                <li>Have its tail tucked tightly between back legs.</li>
+                <li>Salivate, pant or lick lips multiple times.</li>
+                <li>Have its ears pulled back or flat.</li>
+            </ul>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/fearful-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/fearful-dog-med.webp">
+                <img class="approach-tipes" src="images/fearful-dog-sm.webp" alt="Image of a fearful dog." width="250" height="250"
+                    loading="lazy">
+            </picture>
+            <p class="disclaimer">Remain calm and avoid sudden movements when approaching a fearful animal. This rescues may take longer.</p>
+
+            <h4>An aggressive animal: </h4>
+            <ul>
+                <li>May have a stiff posture.</li>
+                <li>Cats may hiss at you when you get closer and have the hairs on their spine rise.</li>
+                <li>Dogs may have their tails straight, aligned with their spine.</li>
+                <li>Dogs may growl or bark and show their teeth in a menacing way.</li>
+                <li>Will make strong eye contact.</li>
+            </ul>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/aggressive-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/aggressive-dog-med.webp">
+                <img class="approach-tipes" src="images/aggressive-dog-sm.webp" alt="Image of an aggressive dog." width="250" height="250"
+                    loading="lazy">
+            </picture>
+            <p class="disclaimer"><strong>PROCEED WITH CAUTION.</strong> Approaching an aggresive animal may require additional help or 
+                you may need to call professionals to handle the animal safely. Avoid approaching it alone.
+            </p>
+            
+            <h4>A friendly animal will: </h4>
+            <ul>
+                <li>Move towards you when you offer food or your hand to smell.</li>
+                <li>Dogs may move their tails from side to side.</li>
+                <li>Cats may put their tails up with the tip bent.</li>
+                <li>Look at you with a calm expression.</li>
+            </ul>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/friendly-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/friendly-dog-med.webp">
+                <img class="approach-tipes" src="images/friendly-dog-sm.webp" alt="Image of a friendly dog." width="250"
+                    height="250" loading="lazy">
+            </picture>
+            <p class="disclaimer">Friendly animals are easy to approach but you should still do it carefully.
+                Wait for it to show signs of trust and gently secure with leash, collar, harness or blanket, then take to
+                 crate/ carrier.
+            </p>
+
+            <h4>An injured / ill animal may: </h4>
+            <ul>
+                <li>Be unable to move or get up by itself.</li>
+                <li>Be bleeding from a wound.</li>
+                <li>Be in a lot of pain.</li>
+                <li>React differently than usual.</li>
+            </ul>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/injured-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/injured-dog-med.webp">
+                <img class="approach-tipes" src="images/injured-dog-sm.webp" alt="Image of an injured dog." width="250"
+                    height="250" loading="lazy">
+            </picture>
+            <p class="disclaimer">Injured animals require veterinary assistance and will usually respond well when treated kindly. 
+                Protect your skin before touching them. Avoid touching wounds unless you need to stop a bleeding. Pick up with a clean towel and take to transport.
+            </p>
+        </div>
+
+
+        <div id="transport">
+            <img class="rescue-svg" src="images/car.svg" alt="Car Icon" width="30" height="30" loading="lazy">
+            <h3>Transportation</h3>
+            <p>Take the animal to a secure space, where you can continue monitoring its health.</p>
+            
+            <h4>Apparently healthy animals</h4>
+            <ul>
+                <li>These animals can be taken away from the spot with a leash, if they are not in pain when walking, and taken to a calm area before comencing
+                    initial care.
+                </li>
+                <li>If transported by car, try to use a crate, carrier or carboard box to help them feel safe until you reach your destination.</li>
+            </ul>
+
+            <h4>Injured dogs</h4>
+            <ul>
+                <li>Call for backup if you are alone, it's recommended that someone stays close to the animal until you can provide medical care.
+                    Injured animals may hurt themselves even further trying to escape. Keep them close to the ground and away from loud noises.
+                </li>
+                <li>Avoid securing the dog from an injured place, instead use a crate or box to transport them safely.</li>
+                <li>Protect your car seats with waste bags and a blanket, or towels.</li>
+                <li>Cover the wounds superficially until you reach a veterinarian.</li>
+            </ul>
+
+            <h4>Heavily injured dogs</h4>
+            <ul>
+                <li>If no animal services are available to come, wrap the animal in a thick towel or blanket
+                    and take to the vet as soon as possible.
+                </li>
+                <li>Apply pressure with cloth or sterile gauze over any active bleeding.</li>
+                <li>Drive to the nearest veterinary hospital.</li>
+            </ul>
+        </div>
+
+        <div id="initial-care">
+            <img class="rescue-svg" src="images/heart-pulse.svg" alt="Heart with pulse Icon" width="30" height="30" loading="lazy">
+            <h3>All animals will need a veterinary check up.</h3>
+            <ul>
+                <li>If an animal is responsive, can move by itself and is not in pain, offer water and appropriate food.</li>
+                <li>You may offer shadow or warmth depending on the weather.</li>
+                <li>Keep away from family pets until after being seen by a veterinary.</li>
+                <li>A dog may get a bath if it's friendly and looks healthy. Never bathe an injured animal
+                    without medical recommendation.</li>
+                <li>Take notes on anything that may be useful to care for them later.</li>
+            </ul>
+            
+            
+            <img class="rescue-svg" src="images/warning-sign.svg" alt="Triangle Warning Icon" width="30" height="30" loading="lazy">
+            <p class="disclaimer">Veterinary care is <strong>necessary</strong> to rule out medical conditions that are not visible to the naked eye, deworm, and vaccinate
+                the animal. <strong>This will require
+                money.</strong> If it's not within your possibilities, reach out to local organizations and ask for help. Local authorities may
+                also provide help when needed.
+            </p>
+        </div>
+
+        <div id="record">
+            <img class="rescue-svg" src="images/clipboard-list.svg" alt="Clipboard list Icon" width="30" height="30">
+            <h3>Record of the rescue</h3>
+            <p>Complete a short record of the rescue to get ready for the next step:</p>
+            <form>
+                
+            </form>
+        </div>
+    </section>
+
+
+    <section class="next-step">
+        <p><strong>Rescue completed 2/3</strong></p>
+        <p>Once you've provided initial care, you are ready to learn how to find adecuate temporal and permanent housing for the animal.</p>
+        <a href="adoption.html"><button type="button" class="action-btn" aria-label="Next Step">Step 3 -
+                Fostering & Adoption</button></a>
+    </section>
+</main>
+        
 
     <footer>
         <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50" loading="lazy">
