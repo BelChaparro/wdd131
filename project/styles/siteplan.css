@@ -137,6 +137,10 @@ figcaption {
     margin-bottom: 2rem;
 }
 
+figure img {
+    max-width: 100%;
+}
+
 /* Footer */
 footer {
     background-color: var(--primary);
