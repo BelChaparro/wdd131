@@ -1,0 +1,116 @@
+/* Colors */
+:root {
+    --emergency-color: #a60c0c;
+    --urgent-color: #ffbd42;
+    --safe-color: #006100;
+}
+
+/* Main */
+.hero-section p {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+#stage {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.observe-section {
+    margin: 20px auto;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 4px var(--primary);
+    margin-top: 10px;
+}
+
+h3 {
+    text-align: center;
+    font-size: larger;
+}
+
+h4 {
+    margin-top: 10px;
+}
+
+h5 {
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-top: 20px;
+    padding: .1rem .4rem;
+    border-radius: 5px;
+}
+
+#emergency-title,
+#safe-title {
+    color: var(--light-bg);
+}
+
+#emergency-title {
+    background: var(--emergency-color);
+}
+
+#urgent-title {
+    background: var(--urgent-color);
+}
+#safe-title {
+    background: var(--safe-color);
+}
+
+.assess-situation {
+    background-color: var(--medium-bg);
+    padding: .7rem;
+    border-radius: 5px;
+    margin-top: 1.35rem;
+}
+
+.disclaimer {
+    margin-top: 10px;
+    color: var(--accent);
+}
+
+.assess-svg {
+    display: block;
+    margin: 0 auto;
+    width: 30px;
+    height: 30px;
+}
+
+.assess-situation label {
+    display: block;
+}
+
+.assess-situation input[type="radio"],
+.assess-situation input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.assess-situation ul {
+    margin: 5px 5px 5px 20px;
+}
+
+.rec-action {
+    background-color: var(--light-bg);
+    padding: .2rem;
+    border-radius: 5px;
+    border: 1px dotted var(--primary);
+}
+.rec-action strong{
+    color: var(--accent);
+}
+
+.next-step {
+    box-shadow: 2px 2px 10px var(--primary);
+    border-radius: 5px;
+    padding: .7rem;
+    margin: 20px auto;
+}
+
+.next-step a {
+    text-decoration: none;
+}
