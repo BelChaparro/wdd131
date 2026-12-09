@@ -4,9 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>References</title>
+
+    <meta name="author" content="Belén Chaparro" />
+    <meta name="description"
+        content="WDD131 - Dynamic Web Fundamentals final Project. This is the References page for the 'One Paw at a Time' site.
+            It includes a list of resources used throughout the project." />
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/base.css" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro&family=Source+Sans+3&display=swap" rel="stylesheet">
+    
+    <!-- Scripts -->
+    <script src="scripts/base.js" defer></script>
 </head>
 <body>
-    <header>References page</header>
+    <header>
+        <img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50">
+        <h1>References page</h1>
+        <button type="button" id="menu" aria-label="Toggle menu"></button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" class="active" id="home">Home</a></li>
+                <li><a href="observe.html" id="observe">Recognize a need</a></li>
+                <li><a href="rescue.html" id="rescue">How to help</a></li>
+                <li><a href="adoption.html" id="adoption">Fostering & Adoption</a></li>
+                <li><a href="contact.html" id="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
         <h2>Images</h2>
         <ul>
@@ -20,7 +50,19 @@
             <li>Rescue page - Photo by Next image Capture:  <a href="https://www.pexels.com/es-es/foto/animal-mascota-mono-mirando-13349425/">Friendly dog</a></li>
             <li>Rescue page - Photo de Nothing Ahead: <a href="https://www.pexels.com/es-es/foto/ciudad-calle-animal-perro-10722284/">Injured/Ill dog</a></li>
             <li>Rescue page - Download Icon: <a href="https://www.svgrepo.com/">https://www.svgrepo.com/</a></li>
+            <li>Fostering & Adoption page - Photo by Rafael Barros: <a href="https://www.pexels.com/es-es/foto/perro-marron-relajandose-en-el-interior-en-una-cama-acogedora-37388025/">Dog on sheets</a></li>
+            <li>Fostering & Adoption page - Photo by Koke Valle : <a href="https://www.pexels.com/es-es/foto/animal-perro-mascota-mamifero-11430658/">Smiling dog</a></li>
+            <li>Fostering & Adoption page - Housing Icon <a href="https://gemini.google.com/image">Gemini image generator</a></li>
+            <li>Fostering & Adoption page - Other Icons <a href="https://fontawesome.com/">Font Awesome</a></li>
+            <li><a href=""></a></li>
         </ul>
     </main>
+
+    <footer><img id="site-logo" src="images/site-logo.svg" alt="Site Logo" width="50" height="50" loading="lazy">
+        <p id="site-name"> -- <strong>One Paw at a Time</strong> -- </p>
+        <p>&copy; <span id="current-year"></span> | A. Belén Chaparro | Argentina | <a href="references.html"
+                id="ref-link">References</a></p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
 </body>
 </html>
