@@ -1,4 +1,8 @@
 /* Main */
+section a {
+    text-decoration: none;
+}
+
 .hero img {
     width:100%;
     height: 100%;
