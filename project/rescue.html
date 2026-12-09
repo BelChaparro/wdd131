@@ -219,7 +219,42 @@
             <img class="rescue-svg" src="images/clipboard-list.svg" alt="Clipboard list Icon" width="30" height="30">
             <h3>Record of the rescue</h3>
             <p>Complete a short record of the rescue to get ready for the next step:</p>
-            <form>
+            <form method="get" action="" class="rescue-form">
+                <fieldset>
+                    <legend>Rescue information: </legend>
+                    <label>Date of Rescue: *
+                        <input type="date" id="date" name="date" required>
+                    </label>
+                    <label>Place: *
+                        <input type="text" id="place" name="place" required>
+                    </label>
+                    <label>Species: *
+                        <select id="species" name="species" required>
+                            <option value="" disabled selected>Select Species ...</option>
+                            <option value="dog">Dog</option>
+                            <option value="cat">Cat</option>
+                            <option value="other">Other / I'm not sure</option>
+                        </select>
+                    </label>
+                    <label>Health state: *
+                        <textarea id="health-state"required></textarea>
+                    </label>
+                    <label>Description of animal: <span class="optional">(Optional)</span> 
+                        <textarea id="rescue-desc"></textarea>
+                    </label>
+                    <div>Received veterinary care?: *</div>
+                    <label><input type="radio" name="care" id="no-vet-care" value="no" required>No</label>
+                    <label><input type="radio" name="care" id="vet-care" value="yes" >Yes</label>
+                    <label><input type="radio" name="care" id="notyet-vet-care" value="not-yet">Not yet</label>
+
+                    <label>Aditional information: <span class="optional">(Optional)</span>
+                        <textarea id="additional-info"></textarea>
+                    </label>
+
+                    <button id="rescue-btn" type="submit">Save Rescue Record<img id="download-svg" src="images/download-icon.svg" alt="Download Icon" width="20" height="20"></button>
+
+                    <p class="disclaimer">Note: required fields are marked with <strong>*</strong>.</p>
+                </fieldset>
                 
             </form>
         </div>

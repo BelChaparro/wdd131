@@ -104,6 +104,7 @@ h5 {
     color: var(--accent);
 }
 
+/* Next Steps */
 .next-step {
     box-shadow: 2px 2px 10px var(--primary);
     border-radius: 5px;

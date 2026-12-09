@@ -1,0 +1,153 @@
+/* Main */
+.hero-section p:first-child {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.hero img,
+.approach-tipes {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 4px var(--primary);
+    margin-top: 10px;
+}
+
+#stage {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+h3 {
+    text-align: center;
+    font-size: larger;
+}
+
+h4 {
+    margin-top: 20px;
+    text-decoration: underline;
+    letter-spacing: 1px;
+}
+
+/* Rescue steps */
+#prepare,
+#approach,
+#transport,
+#initial-care,
+#record {
+    background-color: var(--medium-bg);
+    padding: .7rem;
+    border-radius: 5px;
+    margin-top: 1.35rem;
+}
+
+.disclaimer {
+    color: var(--accent);
+    background-color: var(--light-bg);
+    padding: .2rem;
+    border-radius: 5px;
+}
+
+.rescue-svg {
+    display: block;
+    margin: 0 auto;
+    width: 30px;
+    height: 30px;
+}
+
+ul {
+    margin: 5px 5px 5px 20px;
+}
+
+#items-list label,
+.rescue-form label {
+    display: block;
+}
+
+#items-list input[type="checkbox"],
+.rescue-form input[type="radio"] {
+    margin-right: 6px;
+}
+
+.marker {
+    color: var(--accent);
+}
+
+/* Rescue Form */
+.rescue-form {
+    margin-top: 10px;
+}
+
+.rescue-form fieldset {
+    padding: .7rem;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.rescue-form input[type="date"],
+.rescue-form input[type="texatarea"],
+.rescue-form input[type="text"],
+.rescue-form select,
+.rescue-form textarea {
+    display: block;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: .75rem;
+    color: var(--dark-text);
+    width: 100%;
+    max-width: 400px;
+    appearance: none; /* Overrides default browser styles */
+}
+
+.rescue-form div,
+.rescue-form label {
+    padding-top: 1rem;
+    color: var(--dark-text);
+    max-width: 400px;
+    font-weight: bold;
+}
+
+.rescue-form button {
+    border: none;
+    background-color: var(--accent);
+    border-radius: 5px;
+    color: var(--light-bg);
+    padding: .8rem;
+    width: 96%;
+    max-width: 200px;
+    margin: 1rem auto;
+    box-shadow: 1px 1px 4px var(--primary);
+    cursor: pointer;
+    display: block;
+}
+
+#download-svg {
+    display: block;
+    margin: 0 auto;
+}
+
+.optional {
+    color: var(--accent);
+}
+
+.rescue-form div {
+    margin-bottom: -.7rem;
+}
+
+.rescue-form .disclaimer {
+    margin-top: 1rem;
+}
+
+/* Next Steps */
+.next-step {
+    box-shadow: 2px 2px 10px var(--primary);
+    border-radius: 5px;
+    padding: .7rem;
+    margin: 20px auto;
+}
+
+.next-step a {
+    text-decoration: none;
+}
