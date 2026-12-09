@@ -1,0 +1,32 @@
+/* Main */
+.hero-section p:first-child {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.hero img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 4px var(--primary);
+    margin-top: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+#stage {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+h3 {
+    text-align: center;
+    font-size: larger;
+}
+
+h4 {
+    margin-top: 20px;
+    text-decoration: underline;
+    letter-spacing: 1px;
+}
