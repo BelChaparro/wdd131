@@ -1,0 +1,29 @@
+/* Large view */
+@media screen and (min-width: 1024px) {
+    .action-section img .approach-types {
+        width: 500px;
+        height: 500px;
+    }
+}
+
+/* Medium view */
+@media screen and (min-width: 37.5em) {
+
+    img .approach-types {
+        width: 500px;
+        height: 500px;
+    }
+
+    section {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    #prepare,
+    #approach,
+    #transport,
+    #initial-care,
+    #record {
+        padding: 3rem;
+    }
+}
