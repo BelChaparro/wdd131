@@ -10,13 +10,13 @@ function getAssessmentData() {
     const placeSelection = document.querySelector('input[name="place-radio-group"]:checked')?.id;
     const dangersSelection = [...document.querySelectorAll('input[name="danger-chbx-group"]:checked')].map(danger => danger.id);
     const physicalStateSelection = [...document.querySelectorAll('input[name="state-chbx-group"]:checked')].map(state => state.id);
-    const behavior = [...document.querySelectorAll('input[name="behavior-chbx-group"]:checked')].map(mood => mood.id);
+    const behaviorSelection = [...document.querySelectorAll('input[name="behavior-chbx-group"]:checked')].map(mood => mood.id);
 
     return {
         place: placeSelection,
         dangers: dangersSelection,
         physicalState: physicalStateSelection,
-        behavior: behavior,
+        behavior: behaviorSelection,
     }
 }
 
