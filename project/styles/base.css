@@ -146,9 +146,11 @@ main section {
     background-color: var(--accent);
     color: var(--white);
     border: none;
-    padding: 1rem 3rem;
+    max-width: 250px;
+    padding: .8rem 2.7rem;
     border-radius: 6px;
-    font-size: 16px;
+    font-size: 17px;
+    text-align: center;
 }
 
 .action-btn:hover {
