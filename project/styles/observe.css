@@ -72,7 +72,7 @@ h5 {
 .urgency {
     background-color: var(--light-bg);
     margin: 10px auto;
-    padding: .7;
+    padding: .15rem;
     border: 2px dotted var(--accent);
     border-radius: 5px;
 }

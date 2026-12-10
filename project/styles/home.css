@@ -20,7 +20,7 @@ section a {
 }
 
 section .step-title {
-    letter-spacing: 10%;
+    letter-spacing: 2px;
     color: var(--accent);
     background-color: var(--light-bg);
     padding: .3rem;
