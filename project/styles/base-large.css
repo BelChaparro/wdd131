@@ -2,40 +2,47 @@
 @media screen and (min-width: 45.625em) { /* 1000px */
 
     /* Header*/
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
     #menu {
         display: none; /* Hide ☰ button */
     }
 
-    .navigation {
+    nav .navigation {
+        display: flex;
         flex-direction: row;
         justify-content: flex-end;
+        gap: 2.5rem;
     }
 
     .navigation a {
         display: block;
         flex: 1 1 100%;
+        font-size: larger;
     }
 
     img {
         width: 400px;
         height: 250px;
     }
+
+    /* Main */
+    main {
+        max-width: 1200px;
+    }
 }
 
 /* Medium view */
 @media screen and (min-width: 37.5em) {
-    /*600px */
 
     /* Header */
     #site-logo {
         width: 100px;
         height: 100px;
+    }
+
+    nav .navigation {
+        margin-top: 10px;
+        justify-content: space-around;
+        gap: 0;
     }
 
     header p {
@@ -44,5 +51,10 @@
 
     h1 {
         font-size: 2rem;
+    }
+
+    /* Main */
+    section {
+        margin: 3.5rem 0;
     }
 }
