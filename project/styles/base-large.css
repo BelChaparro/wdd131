@@ -34,7 +34,7 @@
 @media screen and (min-width: 37.5em) {
 
     /* Header */
-    #site-logo {
+    .site-logo {
         width: 100px;
         height: 100px;
     }
