@@ -135,3 +135,8 @@ h5 {
 .next-step a {
     text-decoration: none;
 }
+
+.next-step h3 {
+    text-align: left;
+    letter-spacing: 1px;
+}
