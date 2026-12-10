@@ -1,0 +1,61 @@
+/* Contact Form */ 
+.contact-form {
+    margin-top: 10px;
+}
+
+.contact-form fieldset {
+    background-color: var(--medium-bg);
+    padding: .7rem;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.contact-form input[type="tel"],
+.contact-form input[type="text"],
+.contact-form textarea {
+    display: block;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: .75rem;
+    color: var(--dark-text);
+    width: 100%;
+    max-width: 400px;
+    appearance: none; /* Overrides default browser styles */
+}
+
+.contact-form label {
+    display: block;
+    padding-top: 1rem;
+    color: var(--dark-text);
+    max-width: 400px;
+    font-weight: bold;
+}
+
+.contact-form input[type="submit"] {
+    border: none;
+    background-color: var(--accent);
+    border-radius: 5px;
+    color: var(--light-bg);
+    padding: .8rem;
+    width: 96%;
+    max-width: 200px;
+    margin: 1rem auto;
+    box-shadow: 1px 1px 4px var(--primary);
+    cursor: pointer;
+    display: block;
+}
+
+.disclaimer {
+    color: var(--accent);
+    background-color: var(--light-bg);
+    padding: .2rem;
+    border-radius: 5px;
+}
+
+.form-msg {
+    color: var(--accent);
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}

@@ -14,6 +14,7 @@
     <!-- Styles -->
     <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/contact.css" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,6 +23,7 @@
 
     <!-- Scripts -->
     <script src="scripts/base.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
 </head>
 
 <body>
@@ -42,7 +44,27 @@
     </header>
 
     <main>
+        <form method="get" action="" class="contact-form">
+            <fieldset>
+                <div class="form-msg">Please let us know what you need</div>
 
+                <label>Your Name: *
+                    <input type="text" id="user-name" name="user-name" required>
+                </label>
+
+                <label>Phone: *
+                    <input type="tel" id="user-phone" name="user-phone" required>
+                </label>
+
+                <label>Let us know what you need: *
+                    <textarea id="request" name="request" placeholder="Write your request here..." required></textarea>
+                </label>
+
+                <input type="submit" value="Send Help Request">
+
+                <p class="disclaimer">Note: Required fields are marked with a <strong>*</strong>.</p>
+            </fieldset>
+        </form>
     </main>
 
     <footer>
