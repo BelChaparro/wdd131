@@ -1,0 +1,23 @@
+/* Medium view */
+@media screen and (min-width: 37.5em) {
+
+    section {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .steps {
+        padding: 3rem;
+    }
+
+    .need-help {
+        text-align: center;
+    }
+
+}
+
+/* Large view */
+@media screen and (min-width: 1024px) {
+    /* Main */
+
+}

@@ -1,11 +1,3 @@
-/* Large view */
-@media screen and (min-width: 1024px) {
-    .action-section img .approach-types {
-        width: 500px;
-        height: 500px;
-    }
-}
-
 /* Medium view */
 @media screen and (min-width: 37.5em) {
 
@@ -27,3 +19,12 @@
         padding: 3rem;
     }
 }
+
+/* Large view */
+@media screen and (min-width: 1024px) {
+    .action-section img .approach-types {
+        width: 500px;
+        height: 500px;
+    }
+}
+

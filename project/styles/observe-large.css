@@ -1,0 +1,13 @@
+/* Medium view */
+@media screen and (min-width: 37.5em) {
+
+    section {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .assess-situation {
+        padding: 3rem;
+    }
+
+}

@@ -23,8 +23,8 @@
 }
 
 .tip {
-    display: flex;
-    flex-direction: row;
+    margin-top: 10px;
+    display: inline-flex;
     align-items: center;
 }
 
