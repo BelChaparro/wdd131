@@ -30,6 +30,15 @@ h4 {
     letter-spacing: 1px;
 }
 
+/* Recommended sections Styles */
+.recommended {
+    background-color: var(--accent);
+    color: var(--light-bg);
+    float: right;
+    padding: .2rem;
+    border-radius: 5px;
+}
+
 /* Rescue steps */
 #prepare,
 #approach,

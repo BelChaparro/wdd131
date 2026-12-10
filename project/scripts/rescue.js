@@ -1,3 +1,32 @@
+// Get assessment data from localStorage to highlight relevant information from the page:
+const storedAssessment = JSON.parse(localStorage.getItem("conditionAssessment"));
+const behaviorSections = {
+    "behavior-opt-1": "friendly-animal",
+    "behavior-opt-2": "fearful-animal",
+    "behavior-opt-3": "fearful-animal",
+    "behavior-opt-4": "aggressive-animal",
+    "behavior-opt-5": "injured-animal"
+}
+
+// Create function to highlight areas of interest depending on stored behavior:
+function highlightBehavior() {
+    if (!storedAssessment || !storedAssessment.behavior) return;
+
+    storedAssessment.behavior.forEach(behavior => {
+        const sectionId = behaviorSections[behavior];
+
+        if (sectionId) {
+            const section = document.getElementById(sectionId);
+
+            section.insertAdjacentHTML("afterbegin", `<p class="recommended"> Recommended</p>`);
+        }
+    });
+}
+
+// Call highlighBehavior function:
+highlightBehavior();
+
+
 // Get rescue-items element from document:
 const itemsList = document.querySelector("#items-list");
 
