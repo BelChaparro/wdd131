@@ -46,20 +46,37 @@ h5 {
     border-radius: 5px;
 }
 
-#emergency-title,
-#safe-title {
+.emergency-title,
+.safe-title {
     color: var(--light-bg);
 }
 
-#emergency-title {
+.emergency-title,
+.urgent-title,
+.safe-title {
+    padding: .1rem .4rem;
+    border-radius: 5px
+}
+
+.emergency-title {
     background: var(--emergency-color);
 }
 
-#urgent-title {
+.urgent-title {
     background: var(--urgent-color);
 }
-#safe-title {
+.safe-title {
     background: var(--safe-color);
+}
+
+.urgency {
+    margin: 10px auto;
+    padding: .7;
+    border: 2px dotted var(--accent);
+}
+
+.urgency p {
+    text-align: center;
 }
 
 .assess-situation {

@@ -64,17 +64,16 @@
                 <p>First, assess environmental conditions:</p>
 
                 <h4>Where is the animal?</h4>
-                <label><input type="radio" id="r-opt-1" name="place-radio-group" value="opt-1">On a street or transit zone</label>
-                <label><input type="radio" id="r-opt-2" name="place-radio-group" value="opt-2">On an open space or field</label>
-                <label><input type="radio" id="r-opt-3" name="place-radio-group" value="opt-3">Close to residential area or businesses</label>
-                <label><input type="radio" id="r-opt-4" name="place-radio-group" value="opt-4">Someplace else</label>
+                <label><input type="radio" id="r-opt-1" name="place-radio-group" value="street" checked>On a street or transit zone</label>
+                <label><input type="radio" id="r-opt-2" name="place-radio-group" value="open-space">On an open space or field</label>
+                <label><input type="radio" id="r-opt-3" name="place-radio-group" value="residential">Close to residential area or businesses</label>
 
                 <h4>Is there any danger nearby?</h4>
-                <label><input type="checkbox" id="danger-opt-1" name="danger-chbx-group" value="opt-1">Vehicles or close transit</label>
-                <label><input type="checkbox" id="danger-opt-2" name="danger-chbx-group" value="opt-2">Other animals</label>
-                <label><input type="checkbox" id="danger-opt-3" name="danger-chbx-group" value="opt-3">Extreme weather conditions</label>
-                <label><input type="checkbox" id="danger-opt-4" name="danger-chbx-group" value="opt-4">People or dangerous elements</label>
-                <label><input type="checkbox" id="danger-opt-5" name="danger-chbx-group" value="opt-5">None that I can identify</label>
+                <label><input type="checkbox" id="danger-opt-1" name="danger-chbx-group" value="transit">Vehicles or close transit</label>
+                <label><input type="checkbox" id="danger-opt-2" name="danger-chbx-group" value="animals">Other animals</label>
+                <label><input type="checkbox" id="danger-opt-3" name="danger-chbx-group" value="weather">Extreme weather conditions</label>
+                <label><input type="checkbox" id="danger-opt-4" name="danger-chbx-group" value="people">People or dangerous elements</label>
+                <label><input type="checkbox" id="danger-opt-5" name="danger-chbx-group" value="none">None that I can identify</label>
             </div>
 
             
@@ -84,19 +83,21 @@
                 <p>Consider physical conditions, mobility and behaviour:</p>
 
                 <h4>Physical state:</h4>
-                <label><input type="checkbox" id="state-opt-1" name="state-chbx-group" value="opt-1">Open wounds / active bleeding</label>
-                <label><input type="checkbox" id="state-opt-2" name="state-chbx-group" value="opt-2">Dificulty breathing</label>
-                <label><input type="checkbox" id="state-opt-3" name="state-chbx-group" value="opt-3">Weakness</label>
-                <label><input type="checkbox" id="state-opt-4" name="state-chbx-group" value="opt-4">Unable to move</label>
-                <label><input type="checkbox" id="state-opt-5" name="state-chbx-group" value="opt-5">Has dried blood on fur</label>
-                <label><input type="checkbox" id="state-opt-6" name="state-chbx-group" value="opt-6">Seems okay</label>
+                <label><input type="checkbox" id="state-opt-1" name="state-chbx-group" value="bleeding">Open wounds / active bleeding</label>
+                <label><input type="checkbox" id="state-opt-2" name="state-chbx-group" value="dificulty breathing">Dificulty breathing</label>
+                <label><input type="checkbox" id="state-opt-3" name="state-chbx-group" value="weakness">Weakness</label>
+                <label><input type="checkbox" id="state-opt-4" name="state-chbx-group" value="unable to move">Unable to move</label>
+                <label><input type="checkbox" id="state-opt-5" name="state-chbx-group" value="hurt">Has dried blood on fur</label>
+                <label><input type="checkbox" id="state-opt-6" name="state-chbx-group" value="okay">Seems okay</label>
+                <label><input type="checkbox" id="state-opt-7" name="state-chbx-group" value="unconscious">Unconscious</label>
+                <label><input type="checkbox" id="state-opt-8" name="state-chbx-group" value="neurological">Seizures / Neurological damage</label>
 
                 <h4>Behavior:</h4>
-                <label><input type="checkbox" id="behavior-opt-1" name="behavior-chbx-group" value="opt-1">Calm / friendly</label>
-                <label><input type="checkbox" id="behavior-opt-2" name="behavior-chbx-group" value="opt-2">Frightened</label>
-                <label><input type="checkbox" id="behavior-opt-3" name="behavior-chbx-group" value="opt-3">Tries to escape</label>
-                <label><input type="checkbox" id="behavior-opt-4" name="behavior-chbx-group" value="opt-4">Seems defensive / agressive</label>
-                <label><input type="checkbox" id="behavior-opt-5" name="behavior-chbx-group" value="opt-5">Disoriented</label>
+                <label><input type="checkbox" id="behavior-opt-1" name="behavior-chbx-group" value="chill">Calm / friendly</label>
+                <label><input type="checkbox" id="behavior-opt-2" name="behavior-chbx-group" value="scared">Frightened</label>
+                <label><input type="checkbox" id="behavior-opt-3" name="behavior-chbx-group" value="escapee">Tries to escape</label>
+                <label><input type="checkbox" id="behavior-opt-4" name="behavior-chbx-group" value="aggressive">Seems defensive / agressive</label>
+                <label><input type="checkbox" id="behavior-opt-5" name="behavior-chbx-group" value="disoriented">Disoriented</label>
 
                 <p class="disclaimer">Note: This is NOT a diagnosis, just a mere initial assessment.</p>
             </div>
@@ -105,12 +106,15 @@
             <div class="assess-situation">
                 <img class="assess-svg" src="images/clock.svg" alt="Clock Icon" width="30" height="30">
                 <h3>How urgent is the situation?</h3>
+                
+                <div class="urgency">
+                    <p>Recommendation:</p>
+                </div>
+
                 <p>Determine assistance needs and identify warning signs:</p>
 
-                <div class="urgency"></div>
-
-                <h4>Can you identify any of this warning signs?</h4>
-                <h5 id="emergency-title">Emergency</h5>
+                <h4>Can you identify any of these warning signs?</h4>
+                <h5 class="emergency-title">Emergency</h5>
                 <ul>
                     <li>Dificulty breathing.</li>
                     <li>Active/ abundant bleeding.</li>
@@ -120,7 +124,7 @@
                 </ul>
                 <p class="rec-action"><strong>→ Action: </strong>Seek urgent veterinary assistance. Do not delay doing so in order to complete the guide.</p>
                 
-                <h5 id="urgent-title">Prioritary Assistance</h5>
+                <h5 class="urgent-title">Prioritary Assistance</h5>
                 <ul>
                     <li>Recognizable weakness.</li>
                     <li>Wounds with dried blood (small or medium sized).</li>
@@ -130,7 +134,7 @@
                 </ul>
                 <p class="rec-action"><strong>→ Action: </strong> Seek professional assistance and arrange for prompt help. Move on to step 2 of the guide.</p>
 
-                <h5 id="safe-title">No evident signs of emergency</h5>
+                <h5 class="safe-title">No evident signs of emergency</h5>
                 <ul>
                     <li>No visible injuries or serious symptoms.</li>
                     <li>The animal can move by itself.</li>

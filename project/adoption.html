@@ -13,6 +13,7 @@
     <!-- Styles -->
     <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/adoption.css"/>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,7 +42,98 @@
     </header>
 
     <main>
+        <section class="hero-section">
+            <p>Interactive Guide - <span id="stage">STAGE 3 of 3</span></p>
+            <h2 class="title">Transit and Find a permanent Home</h2>
+            <div class="hero">
+                <img src="images/fostering.svg" alt="Vector image of a dog and cat inside a home with a heart."
+                        width="250" height="250">
+                <p>Help the animal recover and prepare for adoption.</p>
+            </div>
+        </section>
 
+        <section class="steps">
+            <img class="foster-svg" src="images/paw.svg" alt="Paw Icon" width="30" height="30" loading="lazy">
+            <h3>Get to know the animal</h3>
+            <p> During the foster period, observe their behavior, habits and needs. This information will be
+                useful when looking for a permanent home.</p>
+            <p class="disclaimer tip"><img class="foster-svg" src="images/lightbulb.svg" alt="Lightbulb Icon" width="30" height="30" loading="lazy">Tip: Give the animal time to adapt.</p>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/foster-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/foster-dog-med.webp">
+                <img class="dog-img" src="images/foster-dog-sm.webp" alt="Image of a dog resting in a foster home over many blankets." width="250" height="250" loading="lazy">
+            </picture>
+        </section>
+
+        <section class="steps">
+            <img class="foster-svg" src="images/clipboard-list.svg" alt="Clipboard List Icon" width="30" height="30" loading="lazy">
+            <h3>What information to collect?</h3>
+            <p>Take notes about:</p>
+            <label><input type="checkbox" id="opt-1" name="chbx-group" value="opt-1">Personality: calm, active, shy...</label>
+            <label><input type="checkbox" id="opt-2" name="chbx-group" value="opt-2">Socialization: how they react to people and other animals.</label>
+            <label><input type="checkbox" id="opt-3" name="chbx-group" value="opt-3">Habits: eating, sleeping, hygiene.</label>
+            <label><input type="checkbox" id="opt-4" name="chbx-group" value="opt-4">Needs: exercise, companionship, special care.</label>
+            <label><input type="checkbox" id="opt-5" name="chbx-group" value="opt-5">Behavior: fears, things that bring comfort...</label>
+            <label><input type="checkbox" id="opt-6" name="chbx-group" value="opt-6">Health: diagnoses, treatments, vaccinations.</label>
+            <label><input type="checkbox" id="opt-7" name="chbx-group" value="opt-7">Energy level: Hyper-active, normal, lazy.</label>
+        </section>
+
+        <section class="steps">
+            <img class="foster-svg" src="images/profile.svg" alt="Profile Icon" width="30" height="30" loading="lazy">
+            <h3>Prepare for an Adoption Profile</h3>
+            <p>When the animal is ready for adoption, you'll need to create aprofile with the information you collected.
+                This profile may include:</p>
+            <ul>
+                <li>Current (high-quality) photos.</li>
+                <li>Name and physical characteristics.</li>
+                <li>Species, sex and approximate age.</li>
+                <li>Size and weight (if applicable).</li>
+                <li>Personality traits and habits.</li>
+                <li>Compatibility with children.</li>
+                <li>Compatibility with other animals.</li>
+                <li>Veterinary information.</li>
+                <li>Special care needs (if any).</li>
+                <li>Ideal home environment.</li>
+            </ul>
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/smiling-dog-large.webp">
+                <source media="(min-width: 600px)" srcset="images/smiling-dog-med.webp">
+                <img class="dog-img" src="images/smiling-dog-sm.webp" alt="Image of a smiling dog facing the camera." width="250" height="250" loading="lazy">
+            </picture>
+        </section>
+
+        <section class="steps">
+            <img class="foster-svg" src="images/fostering.svg" alt="Vector image of a dog and a cat in a home with a heart." width="30" height="30" loading="lazy">
+            <h3>Find the Right Family</h3>
+            <p>Share the profile through trusted channels:</p>
+            <ul>
+                <li>Pet adoption groups and social media.</li>
+                <li>Rescue organizations (they also provide additional dissemination channels).</li>
+                <li>Your community network (social media, family, friends).</li>
+            </ul>
+
+            <div id="sample-q">
+                <h4>Download a sample questionaire to filter families according to animal needs <strong>↓</strong></h4>
+            <a href="https://www.pdffiller.com/es/editor/2129411155?cs_su=94af9291-552c-4297-87a1-8ec23e288765&cs_uu=9e7927d9-0da3-4a0f-b917-9d656d4d686f&mode=force_choice&requestHash=d80303a655b05572cf911834aa64bd762e6d023d336c15b2c564e00423e74e8e#d610915e370e46e99e15b2db97fc6872">Sample questionare</a>
+            </div>
+            <p class="disclaimer">
+                <img class="foster-svg" src="images/handshake.svg" alt="Handshake Icon" width="30" height="30" loading="lazy">
+            Take time to evaluate potential adopters and make sure they are the right fit for the animal.</p>
+        </section>
+
+        <section class="steps">
+            <h3>Once you select a family, arrange adoption details</h3>
+            <p>Congratulations! You've found a loving permanent home for a soul in need! You took action
+                one paw at a time!</p>
+            <img class="foster-svg" src="images/fostering.svg" alt="Vector image of a dog and a cat in a home with a heart."
+                width="30" height="30" loading="lazy">
+        </section>
+
+        <section class="need-help">
+            <h3><strong>Need help in any part of the process?</strong></h3>
+            <p>Complete a form to let us know all your questions and we'll contact you shortly!</p>
+            <a href="contact.html"><button type="button" class="action-btn" aria-label="Need help Contact Form">Get in Contact with Us!</button></a>
+        </section>
     </main>
 
     <footer>

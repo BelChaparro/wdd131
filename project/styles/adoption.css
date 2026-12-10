@@ -3,16 +3,29 @@
     text-align: right;
     margin-bottom: 10px;
 }
-
 .hero img {
+    margin-top: 10px;
+}
+
+.hero img,
+.dog-img {
     width: 250px;
     height: 250px;
     object-fit: cover;
     border-radius: 10px;
-    box-shadow: 1px 1px 4px var(--primary);
-    margin-top: 10px;
     display: block;
     margin: 0 auto;
+}
+
+.dog-img {
+    box-shadow: 1px 1px 4px var(--primary);
+    margin: 20px auto;
+}
+
+.tip {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
 }
 
 #stage {
@@ -23,10 +36,69 @@
 h3 {
     text-align: center;
     font-size: larger;
+    margin-bottom: 10px;
 }
 
 h4 {
     margin-top: 20px;
-    text-decoration: underline;
     letter-spacing: 1px;
+}
+
+/* Foster & Adoption Steps */
+.steps {
+    background-color: var(--medium-bg);
+    padding: .7rem;
+    border-radius: 5px;
+    margin-top: 1.35rem;
+}
+
+.disclaimer {
+    color: var(--accent);
+    background-color: var(--light-bg);
+    padding: .2rem;
+    border-radius: 5px;
+}
+
+.foster-svg {
+    display: block;
+    margin: 0 auto;
+    width: 30px;
+    height: 30px;
+}
+
+ul {
+    margin: 10px 5px 5px 20px;
+}
+
+label {
+    display: block;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+#sample-q {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#sample-q a{
+    padding: 0 .5rem;
+    border-radius: 5px;
+    background-color: var(--light-bg);
+    color: var(--primary);
+    font-size: larger;
+}
+
+/* Need Help */
+.need-help {
+    box-shadow: 2px 2px 10px var(--primary);
+    border-radius: 5px;
+    padding: .7rem;
+    margin: 20px auto;
+}
+
+.need-help a {
+    text-decoration: none;
 }
